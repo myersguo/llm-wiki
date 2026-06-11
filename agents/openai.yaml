@@ -1,0 +1,4 @@
+interface:
+  display_name: "LLM Wiki"
+  short_description: "Maintain a compounding AI conversation wiki"
+  default_prompt: "Use $llm-wiki to file this conversation into the persistent LLM wiki."
